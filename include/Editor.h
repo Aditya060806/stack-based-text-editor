@@ -4,7 +4,6 @@
 #include <stack>
 #include <string>
 #include <vector>
-#include <optional>
 
 class TextBuffer;
 
